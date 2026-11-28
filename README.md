@@ -8,7 +8,7 @@
 
 <img src="https://img.shields.io/badge/B.Sc%20Computer%20Science-Student-blue?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-success?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Open%20to-Internships-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Open%20to-work-orange?style=for-the-badge" />
 
 </div>
 
